@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клуб CHAPPA</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #FFA500;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Меню */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background-color: #111;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar a {
+            color: #FFA500;
+            margin: 0 25px;
+            font-size: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #ffbb33;
+        }
+
+        /* Контейнер */
+        .container {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        /* Кнопка Telegram */
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #FFA500;
+            color: #000;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ffbb33;
+        }
+    </style>
+
+    <script>
+        function openTab(tabName) {
+            document.querySelectorAll(".tab").forEach(tab => tab.classList.add("hidden"));
+            document.getElementById(tabName).classList.remove("hidden");
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Верхнее меню -->
+    <div class="navbar">
+        <a href="#" onclick="openTab('info')">Информация о клубе</a>
+        <a href="#" onclick="openTab('questions')">Вопросы</a>
+        <a href="#" onclick="openTab('quotes')">Цитаты</a>
+    </div>
+
+    <!-- Вкладка 1 -->
+    <div id="info" class="container tab">
+        <h1>Клуб CHAPPA</h1>
+        <p>В этом клубе мы будем развиваться все вместе. Помогать друг другу и узнавать что-то новое.</p>
+
+        <a class="btn" href="https://t.me/+J4vnJNicIHhhNjZi" target="_blank">
+            Перейти в Telegram
+        </a>
+    </div>
+
+    <!-- Вкладка 2 -->
+    <div id="questions" class="container tab hidden">
+        <h1>Вопросы</h1>
+        <p>Если у вас будут вопросы, то пишите мне по этому юзернейму:</p>
+        <p style="font-size: 26px; font-weight: bold; color: #ffbb33;">@Chappaclub</p>
+    </div>
+
+    <!-- Вкладка 3 -->
+    <div id="quotes" class="container tab hidden">
+        <h1>Цитаты</h1>
+        <p>Тут пока пусто</p>
+    </div>
+
+</body>
+</html>
